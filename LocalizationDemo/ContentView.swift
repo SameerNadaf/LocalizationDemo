@@ -8,14 +8,28 @@
 import SwiftUI
 
 struct ContentView: View {
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        
+        NavigationStack {
+            VStack {
+                Text("greeting")
+                    .font(.title2)
+                    .bold()
+                    .padding(.bottom, 20)
+                
+                Text("welcome_message")
+                    .font(.headline)
+            }
+            
+            .navigationTitle("localization")
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Text("language")
+                }
+            }
         }
-        .padding()
+        
     }
 }
 
